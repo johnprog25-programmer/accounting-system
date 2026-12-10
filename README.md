@@ -57,7 +57,7 @@ This project helped me understand and practise:
 ```text
 accounting-system/
 │
-├── main.py
+├── prog.py
 └── README.md
 ```
 
